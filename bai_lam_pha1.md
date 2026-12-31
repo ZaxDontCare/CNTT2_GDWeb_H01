@@ -3,7 +3,7 @@
 - **Mã đề:** 05
 - **Họ tên: Đỗ Duy Thành**
 - **Lớp:CNTT2**
-- **Link repository:**
+- **Link repository:https://github.com/ZaxDontCare/CNTT2_GDWeb_H01/upload**
 - **Hệ điều hành (Windows/macOS):WINDOW**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):Chrome**
 
@@ -11,15 +11,15 @@
 
 ## 4.1. Khung trang và thẻ ngữ nghĩa
 
-- [ ] lang, viewport, title (index.html); viewport (dang-ky.html)
-- [ ] header, nav, main, footer, aside
-- [ ] Một h1; mỗi section có h2
-- [ ] alt cho ảnh; link Facebook mở tab mới
+- [x] lang, viewport, title (index.html); viewport (dang-ky.html)
+- [x] header, nav, main, footer, aside
+- [x] Một h1; mỗi section có h2
+- [x] alt cho ảnh; link Facebook mở tab mới
 
 ## 4.2. Bảng
 
 - [ ] caption, thead, tbody, tfoot
-- [ ] rowspan, colspan
+- [x] rowspan, colspan
 
 ## 4.3. Biểu mẫu
 
@@ -28,13 +28,13 @@
 
 ## 4.4. CSS cơ bản
 
-- [ ] Liên kết style.css ở 2 trang
-- [ ] body, h1, liên kết menu
+- [x] Liên kết style.css ở 2 trang
+- [x] body, h1, liên kết menu
 - [ ] Sửa 3 lỗi ở khối SUA_LOI
 
 ## 4.5. Box Model và Position
 
-- [ ] box-sizing, .container, .card
+- [x] box-sizing, .container, .card
 - [ ] .badge, header dính
 
 ## 4.6. Flexbox
